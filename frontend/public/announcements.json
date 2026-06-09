@@ -1,0 +1,76 @@
+{
+  "announcements": [
+    {
+      "id": 1,
+      "title": "Mid-Term Examinations Schedule",
+      "content": "Mid-term examinations will be conducted from July 20-25, 2025. Please check your individual timetables for specific dates and timings.",
+      "author": "Academic Office",
+      "date": "2025-07-15T10:00:00Z",
+      "priority": "high",
+      "type": "exam"
+    },
+    {
+      "id": 2,
+      "title": "Library Hours Extended",
+      "content": "The library will remain open until 10:00 PM during exam period to provide students with additional study time.",
+      "author": "Library Department",
+      "date": "2025-07-14T14:30:00Z",
+      "priority": "medium",
+      "type": "general"
+    },
+    {
+      "id": 3,
+      "title": "Assignment Submission Deadline",
+      "content": "All pending assignments for DCN and ASSP subjects must be submitted by July 18, 2025. Late submissions will not be accepted.",
+      "author": "Mr. Pradeep",
+      "date": "2025-07-13T09:15:00Z",
+      "priority": "high",
+      "type": "deadline"
+    },
+    {
+      "id": 4,
+      "title": "Technical Workshop on AI/ML",
+      "content": "Join us for an exciting workshop on Artificial Intelligence and Machine Learning on July 22, 2025 from 2:00 PM to 4:00 PM in the main auditorium.",
+      "author": "Technical Committee",
+      "date": "2025-07-12T11:00:00Z",
+      "priority": "medium",
+      "type": "event"
+    },
+    {
+      "id": 5,
+      "title": "Hostel Maintenance Notice",
+      "content": "Hostel water supply will be temporarily suspended on July 17, 2025 from 6:00 AM to 12:00 PM for maintenance work.",
+      "author": "Hostel Administration",
+      "date": "2025-07-11T16:45:00Z",
+      "priority": "medium",
+      "type": "general"
+    },
+    {
+      "id": 6,
+      "title": "Scholarship Applications Open",
+      "content": "Merit-based scholarship applications are now open. Eligible students can apply through the student portal before July 30, 2025.",
+      "author": "Student Affairs",
+      "date": "2025-07-10T08:00:00Z",
+      "priority": "low",
+      "type": "general"
+    },
+    {
+      "id": 7,
+      "title": "Sports Day Registration",
+      "content": "Annual sports day is scheduled for August 5, 2025. Registration for various events is now open. Contact the sports department for more details.",
+      "author": "Sports Department",
+      "date": "2025-07-09T13:20:00Z",
+      "priority": "low",
+      "type": "event"
+    },
+    {
+      "id": 8,
+      "title": "Internet Connectivity Issues",
+      "content": "We are experiencing intermittent internet connectivity issues in the computer lab. Our IT team is working to resolve this as soon as possible.",
+      "author": "IT Department",
+      "date": "2025-07-08T15:30:00Z",
+      "priority": "medium",
+      "type": "general"
+    }
+  ]
+}

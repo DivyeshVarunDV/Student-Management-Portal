@@ -1,0 +1,72 @@
+{
+  "faculty": [
+    {
+      "id": 1,
+      "name": " Mr VIMIT VARGHESE M",
+      "employee_id": "6303121",
+      "email": "vimitvarghese@skcet.ac.in",
+      "phone": "+91 86681630368",
+      "department": "M.Tech Computer Science & Engineering",
+      "designation": "Assistant Professor",
+      "qualification": "M.E. in Computer Science",
+      "experience": 12,
+      "specialization": ["Computer Science Artificial Intelligence"],
+      "research_id": "https://skcet.irins.org/profile/630312",
+      "courses_teaching": [
+        {
+          "course_code": "23CS502",
+          "course_name": "Advanced Server Side Programming",
+          "semester": 5,
+          "year": 3
+        },
+        {
+          "course_code": "21CS702",
+          "course_name": "DevOps",
+          "semester": 7,
+          "year": 4
+        }
+      ],
+      "status": "active",
+      "profile_picture": "/faculty/597398.jpeg"
+    },
+    {
+      "id": 2,
+      "name": "Dr Pradeep R",
+      "employee_id": "FAC002",
+      "email": "pradeepr@skcet.ac.in",
+      "phone": "+91 9876543230",
+      "department": "Electrical & Communication Engineering",
+      "designation": "Assistant Professor",
+      "qualification": "PHD in Networking",
+      "experience": 7,
+      "specialization": ["Telecommunications"],
+      "research_id": "https://skcet.irins.org/profile/317462",
+      "courses_teaching": [
+        {
+          "course_code": "23ITC02",
+          "course_name": "Data Communications and Network",
+          "semester": 5,
+          "year": 3
+        }
+      ],
+      "status": "active",
+      "profile_picture": "/faculty/317462.jpeg"
+    }
+  ],
+  "designations": ["Professor", "Associate Professor", "Assistant Professor"],
+  "departments": [
+    "Computer Science & Engineering",
+    "Electronics & Communication Engineering"
+  ],
+  "faculty_stats": {
+    "total_faculty": 2,
+    "professors": 0,
+    "associate_professors": 0,
+    "assistant_professors": 2
+  },
+  "department_stats": {
+    "Computer Science & Engineering": 1,
+    "Electronics & Communication Engineering": 1
+  },
+  "total_courses_offered": 5
+}
